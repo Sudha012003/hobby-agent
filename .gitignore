@@ -1,0 +1,6 @@
+*.tfstate
+*.tfstate.*
+*.pem
+.terraform/
+.terraform.lock.hcl
+.env
